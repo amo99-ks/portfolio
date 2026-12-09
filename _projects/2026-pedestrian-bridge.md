@@ -8,7 +8,7 @@ technologies:
   - Materials Selection
   - Engineering Optimization
 featured: true
-image: /assets/images/IMG_0354
+image: /assets/images/IMG_0354.jpg
 imagealt: Dimensioned engineering drawing of a pedestrian truss bridge
 ---
 
@@ -26,23 +26,22 @@ The final design achieved a combined longitudinal truss mass of approximately 17
 The objective of this project is to develop a lightweight pedestrian truss bridge spanning a 12m gorge in Ithaca, New York. The bridge must support a uniformly distributed pedestrian load of 30kN while maintaining a minimum factor of safety of 2.0 and a maximum vertical deflection of 25mm. The primary design objective is to minimize structural mass while satisfying these strength, stiffness, and geometric constraints.
 ## Initial Design Concepts
 Both Warren and Pratt truss configurations were considered. Although reducing the number of members can decrease structural mass, excessively long deck panels may introduce practical construction challenges. A four-panel Pratt truss was selected as the initial design because its symmetrical geometry, triangulated structure, and a 3m panel spaving provides a reasonable balance between strutural efficiency and practicality. Subsequent design iterations will investigate the effects of truss height, materials selection, and individual member cross-sectional areas on overall structural performance and mass.
-![Concept Designs](/assets/images/IMG_0334.jpg)
-
+![Concept Designs]({{ '/assets/images/IMG_0334.jpg' | relative_url }})
 ## Truss Geometry
 
 ### Initial Configuration
 The initial design consists of two identical four-panel Pratt trusses separated by a distance of 2m. Each. truss has a total span of 12m and an initial height of 3m. The span is divided into four equally spaced panels, each measuring 3m in length.
-![Initial Design](/assets/images/IMG_0333.jpg)
+![Initial Design]({{ '/assets/images/IMG_0333.jpg' | relative_url }})
 
 ### Member Dimensions
-![Member Dimensions](/assets/images/IMG_0338.jpg)
+![Member Dimensions]({{ '/assets/images/IMG_0338.jpg' | relative_url }})
 
 ### Equivalent Nodal Loading
 To maintain the two-force member assumption, the distributed load was converted into concentrated nodal forces using the tributary length method.
-![Tributary Length Method](/assets/images/IMG_0339.jpg)
+![Tributary Length Method]({{ '/assets/images/IMG_0339.jpg' | relative_url }})
 
 ## Free-Body Diagrams and Support Calculations
-/assets/images/IMG_0340.jpg
+![Fbd and support calculations]({{ '/assets/images/IMG_0340.jpg' | relative_url }})
 The pin support at joint A provides horizontal and vertical reaction components, while the roller support at joint E provides a vertical reaction.
 
 ## Member-Force Analysis
@@ -50,9 +49,9 @@ The internal axial forces were determined using the method of joints. All unknow
 
 Due to the symmetrical geometry and loading, only one side of the truss required independent analysis.
 
-![Method of Joints](/assets/images/IMG_0341.jpg)
+![Method of Joints]({{ '/assets/images/IMG_0341.jpg' | relative_url }})
 
-![Internal Member-Force Diagram](/assets/images/IMG_0342.jpg)
+![Internal Member-Force Diagram]({{ '/assets/images/IMG_0342.jpg' | relative_url }})
 
 The preliminary analysis identified eight tension mebers, four compression members, and one zero-force member. The maximum tensile force was 5.625 kN, while the maximum compressive force was 7.955 kN.
 
@@ -73,8 +72,8 @@ The preliminary cross-sectional dimensions were determined using the axial membe
 
 Individual member diameters were selected to reduce unnecessary material usage while satisfying the strength requirement. Symmetrical members were assigned identical cross-sectional dimensions.
 
-![Cross section and stress calculations](/assets/images/IMG_0343.jpg)
-![Preliminary design diameters](/assets/images/IMG_0344.jpg)
+![Cross section and stress calculations]({{ '/assets/images/IMG_0343.jpg' | relative_url }})
+![Preliminary design diameters]({{ '/assets/images/IMG_0344.jpg' | relative_url }})
 
 The preliminary design achieved a minimum factor of safety of 2.04, occurring in members FG and GH. All members satisfied the initial yielding requirement.
 
@@ -86,17 +85,17 @@ Following preliminary cross-sectional sizing, the mass and weight of each member
 
 The preliminary mass of one longitudinal truss was calculated to be 5.959 kg, resulting in a combined structural mass of 11.918 kg and a total self-weight of 116.912 N.
 
-![Memeber mass and weight](/assets/images/IMG_0345.jpg)
+![Memeber mass and weight]({{ '/assets/images/IMG_0345.jpg' | relative_url }})
 
 To maintain the idealized two-force member assumption, half of each member's weight was assigned to each of its connecting joints. These additional nodal forces were combined with the original pedestrian loads to account for structural self-weight.
 
 
-![Joint loading](/assets/images/IMG_0346.jpg)
-![FBD](/assets/images/IMG_0347.jpg)
+![Joint loading]({{ '/assets/images/IMG_0346.jpg' | relative_url }})
+![FBD]({{ '/assets/images/IMG_0347.jpg' | relative_url }})
 
 The updated vertical support reactions were both calculated to be 7.529 kN. The method of joints was repeated to determine the internal axial forces under the combined pedestrian loading and structural self-weight.
 
-![member force](/assets/images/IMG_0348.jpg)
+![member force]({{ '/assets/images/IMG_0348.jpg' | relative_url }})
 
 Unlike the preliminary analysis, member CG experienced a small compressive force due to the self-weight applied at joint G.
 
@@ -112,7 +111,7 @@ Unlike the preliminary analysis, member CG experienced a small compressive force
 | Minimum factor of safety | 2.028 |
 | Required factor of safety | 2.000 |
 
-![stress and FOS calculations](/assets/images/IMG_0349.jpg)
+![stress and FOS calculations]({{ '/assets/images/IMG_0349.jpg' | relative_url }})
 
 All members satisfied the required minimum factor of safety after incorporating structural self-weight. However, the preliminary cross-sectional dimensions must also satisfy the maximum allowable vertical deflection of 25 mm before the design can be considered feasible.
 
@@ -123,12 +122,12 @@ The vertical deflection of the truss was evaluated using the unit-load method, a
 
 A downward unit load was applied at joint C to calculate the vertical displacement at the midpoint of the bridge. Virtual support reactions and internal member forces were determined using static equilibrium and the method of joints.
 
-![Midpoint force fbd and calculations](/assets/images/IMG_0350.jpg)
+![Midpoint force fbd and calculations]({{ '/assets/images/IMG_0350.jpg' | relative_url }})
 
 The displacement was calculated by summing the virtual work contributions of all 13 members.
 
 
-![deflection calculations](/assets/images/IMG_0351.jpg)
+![deflection calculations]({{ '/assets/images/IMG_0351.jpg' | relative_url }})
 
 The calculated midpoint deflection was 37.093 mm, exceeding the maximum allowable deflection of 25 mm.
 
@@ -136,7 +135,7 @@ The calculated midpoint deflection was 37.093 mm, exceeding the maximum allowabl
 Additional unit-load analyses were performed to determine the vertical displacement of the remaining unsupported joints.
 
 
-![virtual load 2](/assets/images/IMG_0352.jpg)
+![virtual load 2]({{ '/assets/images/IMG_0352.jpg' | relative_url }})
 
 | Joint | Downward Deflection (mm) |
 |---|---:|
@@ -186,7 +185,7 @@ Following the evaluation of several design iterations, a four-panel Pratt truss 
 Individual solid circular member diameters were optimized to reduce structural mass while satisfying the required strength and stiffness constraints.
 
 
-![final dimensioned drawing](/assets/images/IMG_0354.jpg)
+![final dimensioned drawing]({{ '/assets/images/IMG_0354.jpg' | relative_url }})
 
 ### Final Member Specifications
 
@@ -203,8 +202,8 @@ Individual solid circular member diameters were optimized to reduce structural m
 
 The optimized member dimensions were used to recalculate structural self-weight, nodal loads, support reactions, internal member forces, axial stresses, and vertical deflections.
 
-![Loading conditions drawing](/assets/images/IMG_0355.jpg)
-![internal member forces](/assets/images/IMG_0356.jpg)
+![Loading conditions drawing]({{ '/assets/images/IMG_0355.jpg' | relative_url }})
+![internal member forces]({{ '/assets/images/IMG_0356.jpg' | relative_url }})
 
 The maximum absolute axial stress was calculated to be 97.644 MPa, occurring in members BF and DH. This resulted in a minimum factor of safety of 2.458, exceeding the required value of 2.0.
 
