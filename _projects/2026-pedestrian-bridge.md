@@ -9,7 +9,7 @@ technologies:
   - Materials Selection
   - Engineering Optimization
 featured: true
-image: /assets/images/bridge-design.png
+image: /assets/images/IMG_0354
 imagealt: Dimensioned engineering drawing of a pedestrian truss bridge
 ---
 
