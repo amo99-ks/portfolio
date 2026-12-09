@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: "Design and Optimization of a Lightweight Pedestrian Bridge"
