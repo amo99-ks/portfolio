@@ -7,23 +7,13 @@
 
 
 # Site Settings
-<<<<<<< HEAD
-Portfolio Project                   : Your Name
-Adelyn O'Hanlon                     : Your Name
-# One line about you. It appears under your name on the home page, and it is
-# what search engines and messaging apps show when someone shares your link.
-Materials Science engineering student at Cornell interested in biomaterials             : "Mechanical engineering student at Cornell. [What you like working on.]"
-=======
-title                    : Adelyn O'Hanlon
-name                     : Adelyn O'Hanlon
-# One line about you. It appears under your name on the home page, and it is
-# what search engines and messaging apps show when someone shares your link.
-description              : "Materials Science and engineering student at Cornell interested in biomaterials."
->>>>>>> 3848059 (Complete pedestrian bridge portfolio)
+title: Adelyn O'Hanlon
+name: Adelyn O'Hanlon
+description: "Materials Science and Engineering student at Cornell University interested in biomaterials."
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: aqua # light/default, dark, aqua, or desert
+color_scheme: aqua
 
 sass:
   style: compressed
@@ -43,13 +33,11 @@ markdown: kramdown
 kramdown:
   input: GFM
 
-# Plugins (previously gems:)
+# Plugins
 plugins:
   - jekyll-feed
 
-# Files that live in this repository but are never published to the web.
-# Setting this replaces Jekyll's own default list, so the Gemfile and vendor
-# entries below are the defaults kept in place, not new ones.
+# Excluded files
 exclude:
   - README.md
   - assets/readme/
